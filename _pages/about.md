@@ -25,7 +25,7 @@ latest_posts:
 ---
 
 <div class="intro-copy" markdown="1">
-I am a Ph.D. student in the Information Hub at [HKUST (Guangzhou)](https://www.hkust-gz.edu.cn/), working with Chengwei Qin, [Zhijiang Guo](https://cartus.github.io/), and [Yutao Yue](https://ait.hkust-gz.edu.cn/archives/3729). I am also a research intern at Tencent Hunyuan.
+I am a Ph.D. student in the Information Hub at [HKUST (Guangzhou)](https://www.hkust-gz.edu.cn/), working with Chengwei Qin, [Zhijiang Guo](https://cartus.github.io/), and [Yutao Yue](https://ait.hkust-gz.edu.cn/archives/3729). Since September 2026, I have been researching coding agents at Tencent WXG.
 
 I study the internal mechanisms of large language models and turn that understanding into better post-training. I care about explanations that are **causal and testable**, especially for long-horizon reasoning and agentic reinforcement learning.
 
